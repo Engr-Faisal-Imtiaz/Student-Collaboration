@@ -1,0 +1,3 @@
+Name: Friend's Name
+Registration Number: Friend's Registration Number
+Department: Software Engineering
